@@ -1,0 +1,34 @@
+.judul{
+    text-align: center;
+}
+.gambar{
+    width: 250px;
+}
+.gambar img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+main{
+    padding-bottom: 50px;
+}
+.table{
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.item{
+    padding-inline: 10px;
+}
+
+.lable{
+    display: inline-block;
+    width: 75px;
+    font-weight: bold;
+}
+
+footer{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #ffffff;
+}
